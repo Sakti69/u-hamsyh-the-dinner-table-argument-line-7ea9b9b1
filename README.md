@@ -8,7 +8,7 @@ opinion to `/output/entry.txt`:
 
 > Anyone who salts their food before tasting it has already announced they don't trust the cook, the recipe, or their own tongue.
 
-22 words, 131 characters, one line — inside the 180-character cap and the
+22 words, 127 characters, one line — inside the 180-character cap and the
 25-word ask. Salting before tasting is the dinner-table habit everyone has
 seen, and the line turns it into an accusation, which is exactly the kind of
 thing a guest blurts out mid-meal and starts an argument over.

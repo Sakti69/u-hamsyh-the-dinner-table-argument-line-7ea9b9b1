@@ -7,7 +7,7 @@
 // Candidates considered (thinking_revised):
 //   A. "Anyone who salts their food before tasting it has already announced
 //      they don't trust the cook, the recipe, or their own tongue."
-//      (22 words, ~131 chars)
+//      (22 words, ~127 chars)
 //   B. "If your steak needs sauce, the steak failed — and the forty dollars
 //      you paid for it should come with an apology." (22 words, ~113 chars)
 //   C. "Pineapple on pizza is fine; the real crime is ordering it, eating
